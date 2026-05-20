@@ -1,0 +1,6 @@
+{
+  "name": "AI Teacher Quiz",
+  "description": "An AI-powered, highly interactive educational quiz application with multilingual voice tutoring, gamified achievements, and a robust developer/admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
